@@ -1,0 +1,11 @@
+{
+  "loginFailed": "No match for E-Mail Address and/or Password",
+  "firstNameLength": "First Name must be between 1 and 32 characters!",
+  "lastNameLength": "Last Name must be between 1 and 32 characters!",
+  "emailInvalid": "E-Mail Address does not appear to be valid!",
+  "passwordLength": "Password must be between 6 and 40 characters!",
+  "privacyPolicy": "You must agree to the Privacy Policy!",
+  "emailAlreadyRegistered": "E-Mail Address is already registered!",
+  "accountCreated": "Your Account Has Been Created!",
+  "noSearchResults": "There is no product that matches the search criteria."
+}

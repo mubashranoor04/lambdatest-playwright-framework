@@ -1,0 +1,25 @@
+{
+  "name": "lambdatest-ecommerce-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript automation framework (Page Object Model) for the LambdaTest eCommerce Playground - CS 494 Testing Project",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:all-browsers": "playwright test",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --project=chromium --debug",
+    "codegen": "playwright codegen https://ecommerce-playground.lambdatest.io/",
+    "report": "playwright show-report reports/html",
+    "update-excel": "node utils/update-excel.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["playwright", "typescript", "page-object-model", "e2e"],
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "exceljs": "^4.4.0",
+    "typescript": "^7.0.2"
+  }
+}

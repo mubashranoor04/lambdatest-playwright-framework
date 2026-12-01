@@ -1,0 +1,14 @@
+# Playwright / Node
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+.env
+.DS_Store
+
+# Generated reports (the folder itself is kept via .gitkeep)
+reports/html/
+reports/results.json
+reports/test-output/

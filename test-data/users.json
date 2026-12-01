@@ -1,0 +1,7 @@
+{
+  "defaultPassword": "Test@1234",
+  "defaultFirstName": "Ali",
+  "defaultLastName": "Tester",
+  "wrongPassword": "WrongPass@999",
+  "invalidEmailFormat": "invalid-email"
+}

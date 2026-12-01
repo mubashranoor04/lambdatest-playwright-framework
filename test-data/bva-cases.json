@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TC_21_BVA_Password_5Chars",
+    "title": "Password with 5 characters (min - 1) is rejected",
+    "field": "password",
+    "length": 5,
+    "expectAccepted": false,
+    "errorKey": "passwordLength"
+  },
+  {
+    "id": "TC_22_BVA_Password_6Chars",
+    "title": "Password with 6 characters (min) is accepted",
+    "field": "password",
+    "length": 6,
+    "expectAccepted": true,
+    "errorKey": "passwordLength"
+  },
+  {
+    "id": "TC_23_BVA_Password_41Chars",
+    "title": "Password with 41 characters (max + 1) is rejected",
+    "field": "password",
+    "length": 41,
+    "expectAccepted": false,
+    "errorKey": "passwordLength"
+  },
+  {
+    "id": "TC_24_BVA_FirstName_33Chars",
+    "title": "First Name with 33 characters (max + 1) is rejected",
+    "field": "firstName",
+    "length": 33,
+    "expectAccepted": false,
+    "errorKey": "firstNameLength"
+  },
+  {
+    "id": "TC_25_BVA_FirstName_32Chars",
+    "title": "First Name with 32 characters (max) is accepted",
+    "field": "firstName",
+    "length": 32,
+    "expectAccepted": true,
+    "errorKey": "firstNameLength"
+  }
+]
